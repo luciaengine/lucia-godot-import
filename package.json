@@ -1,0 +1,18 @@
+{
+  "name": "godot-import",
+  "version": "1.0.0",
+  "displayName": "Scene Importer for Godot (.tscn)",
+  "icon": "Preview/icon.svg",
+  "screenshot": "Preview/artwork.svg",
+  "description": "Independent importer for Godot 4 projects, .tscn scenes, materials, meshes, textures, cameras, lights, environment, and basic colliders into a Lucia project. Verify asset license terms before importing.",
+  "assets": "Assets/",
+  "modules": [
+    {
+      "name": "godot-import-editor",
+      "kind": "Editor",
+      "lang": "Cpp",
+      "root": "Editor/",
+      "prebuilt": "Binaries/"
+    }
+  ]
+}
